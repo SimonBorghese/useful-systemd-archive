@@ -1,0 +1,8 @@
+[Unit]
+Description=Bind Intel SR-IOV GPUs to VFIO
+
+[Service]
+ExecStart=/usr/local/bin/vfio-bind.sh
+
+[Install]
+WantedBy=graphical.target

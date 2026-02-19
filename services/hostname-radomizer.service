@@ -1,0 +1,11 @@
+[Unit]
+Description=Hostname Randomizer
+After=network.target
+Conflicts=systemd-hostnamed.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/host-random.sh
+
+[Install]
+WantedBy=multi-user.target
